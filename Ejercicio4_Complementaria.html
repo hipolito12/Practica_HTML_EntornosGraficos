@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+ 
+</head>
+<body>
+
+  <h1>Ejercitación 4 – Formularios HTML5</h1>
+
+  <!-- 4.A: Campo requerido -->
+  <h2>4.A - Campo requerido</h2>
+  <form>
+    <label>Nombre (obligatorio): 
+      <input type="text" name="nombre" required>
+    </label>
+    <input type="submit" value="Enviar">
+  </form>
+
+  <!-- 4.B: Campo tipo email -->
+  <h2>4.B - Campo tipo email</h2>
+  <form>
+    <label>Email: 
+      <input type="email" name="correo">
+    </label>
+    <input type="submit" value="Enviar">
+  </form>
+
+  <!-- 4.C: Campo tipo fecha -->
+  <h2>4.C - Campo tipo fecha</h2>
+  <form>
+    <label>Fecha de nacimiento: 
+      <input type="date" name="fecha">
+    </label>
+    <input type="submit" value="Enviar">
+  </form>
+
+  <!-- 4.D: Campo tipo color -->
+  <h2>4.D - Campo tipo color</h2>
+  <form>
+    <label>Elige un color: 
+      <input type="color" name="color">
+    </label>
+    <input type="submit" value="Enviar">
+  </form>
+
+  <!-- 4.E: Campo tipo number con mínimo y máximo -->
+  <h2>4.E - Campo tipo number con min y max</h2>
+  <form>
+    <label>Edad (entre 18 y 99): 
+      <input type="number" name="edad" min="18" max="99">
+    </label>
+    <input type="submit" value="Enviar">
+  </form>
+
+</body>
+</html>

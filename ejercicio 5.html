@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Maquetación con Tablas</title>
+</head>
+<body>
+
+    <table border="1" width="100%" cellspacing="0" cellpadding="15">
+
+        <tr>
+            <td width="80%">
+                <h1>Encabezado</h1>
+            </td>
+            <td width="20%">
+                <img src="utnlogo.png" alt="Logo" width="90">
+            </td>
+        </tr>
+
+        <tr>
+            <td valign="top"> <h3>Menú</h3>
+                <ul>
+                    <li><a href="#articulos">Artículos</a></li>
+                    <li><a href="#info">Más Información</a></li>
+                </ul>
+            </td>
+
+            <td valign="top">
+                <h2>Bienvenido</h2>
+                <p>Usa los enlaces del menú para navegar a las secciones de esta página.</p>
+                
+                <hr> <h2 id="articulos">Artículos en existencia</h2>
+                <table  width="100%">
+                    <tr>
+                        <th>Artículo</th>
+                        <th>Precio</th>
+                    </tr>
+                    <tr>
+                        <td>Producto 1</td>
+                        <td>$100</td>
+                    </tr>
+                    <tr>
+                        <td>Producto 2</td>
+                        <td>$150</td>
+                    </tr>
+                </table>
+
+                <br><br><br> <h2 id="info">Más Información</h2>
+                <p>Para realizar consultas, escriba a: consultas@empresa.com</p>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <h3>Pie de página (Menú)</h3>
+                <ul>
+                    <li><a href="#articulos">Artículos</a></li>
+                    <li><a href="#info">Más Información</a></li>
+                </ul>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
